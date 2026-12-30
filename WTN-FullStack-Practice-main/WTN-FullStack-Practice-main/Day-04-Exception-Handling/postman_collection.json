@@ -1,0 +1,36 @@
+{
+  "info": {
+    "name": "Day-04 Exception Handling & Validation",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    { "name": "404 Student Not Found", "request": { "method": "GET", "url": "http://localhost:8080/students/999" } },
+    {
+      "name": "409 Duplicate Student",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"studentName\": \"Raghavendra\",\n  \"department\": \"CSE\",\n  \"email\": \"raghavendra@example.edu\",\n  \"marks\": 92\n}" },
+        "url": "http://localhost:8080/students"
+      }
+    },
+    {
+      "name": "400 Validation Error",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"studentName\": \"\",\n  \"department\": \"CSE\",\n  \"email\": \"invalid-email\",\n  \"marks\": 125\n}" },
+        "url": "http://localhost:8080/students"
+      }
+    },
+    {
+      "name": "400 Invalid Marks Exception",
+      "request": {
+        "method": "PATCH",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{ \"marks\": 150 }" },
+        "url": "http://localhost:8080/students/1/marks"
+      }
+    }
+  ]
+}

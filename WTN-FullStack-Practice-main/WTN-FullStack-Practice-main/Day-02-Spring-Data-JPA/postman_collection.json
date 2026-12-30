@@ -1,0 +1,14 @@
+{
+  "info": {
+    "name": "Day-02 Spring Data JPA - Student Management",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    { "name": "GET All Students", "request": { "method": "GET", "url": "http://localhost:8080/students" } },
+    { "name": "GET Student By ID", "request": { "method": "GET", "url": "http://localhost:8080/students/1" } },
+    { "name": "GET By Department (CSE)", "request": { "method": "GET", "url": "http://localhost:8080/students/department/CSE" } },
+    { "name": "GET By Name (Raghavendra)", "request": { "method": "GET", "url": "http://localhost:8080/students/name/Raghavendra" } },
+    { "name": "GET Marks Greater Than 88", "request": { "method": "GET", "url": "http://localhost:8080/students/marks-greater-than/88" } },
+    { "name": "GET DB Verify SQL", "request": { "method": "GET", "url": "http://localhost:8080/students/db-verify" } }
+  ]
+}

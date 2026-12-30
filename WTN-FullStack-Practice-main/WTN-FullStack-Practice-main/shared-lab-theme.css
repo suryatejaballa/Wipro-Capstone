@@ -1,0 +1,23 @@
+/* Clean shared lab theme helper CSS */
+:root { --bg: #0f172a; --card: #1e293b; --border: #334155; --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; --ok: #10b981; --warn: #f59e0b; --err: #ef4444; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Roboto, system-ui, sans-serif; background: var(--bg); color: var(--text); }
+.page { max-width: 1180px; margin: 0 auto; padding: 24px 28px; }
+.topbar { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 14px; margin-bottom: 20px; }
+.topbar h1 { margin: 0; font-size: 24px; }
+.badge { background: #0c4a6e; color: #7dd3fc; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.muted { color: var(--muted); font-size: 13px; }
+.btn { background: var(--accent); color: #0f172a; border: none; border-radius: 8px; padding: 8px 14px; font-weight: 700; cursor: pointer; font-size: 13px; }
+.btn.sec { background: #334155; color: var(--text); }
+.btn.ok { background: var(--ok); color: #052e16; }
+.btn.err { background: var(--err); color: #fff; }
+input, select { background: #0b1120; border: 1px solid var(--border); color: var(--text); border-radius: 8px; padding: 8px 10px; font-size: 13px; width: 100%; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); }
+th { color: var(--accent); background: #0b1120; }
+nav a { color: #cbd5e1; text-decoration: none; padding: 6px 12px; border-radius: 8px; font-size: 13px; font-weight: 600; }
+nav a:hover, nav a.active { background: #0c4a6e; color: #7dd3fc; }
+footer { margin-top: 22px; padding-top: 12px; border-top: 1px solid var(--border); color: var(--muted); font-size: 12px; text-align: center; }

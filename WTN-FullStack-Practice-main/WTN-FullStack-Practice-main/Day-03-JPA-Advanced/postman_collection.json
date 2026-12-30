@@ -1,0 +1,14 @@
+{
+  "info": {
+    "name": "Day-03 JPA Advanced",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    { "name": "Page 0 (size 3, sorted by name)", "request": { "method": "GET", "url": "http://localhost:8080/students/page?page=0&size=3&sortBy=studentName&direction=asc" } },
+    { "name": "Sort By Marks DESC", "request": { "method": "GET", "url": "http://localhost:8080/students/sort/marks?direction=desc" } },
+    { "name": "By Department (CSE)", "request": { "method": "GET", "url": "http://localhost:8080/students/department/CSE" } },
+    { "name": "JPQL Top Scorers >= 90", "request": { "method": "GET", "url": "http://localhost:8080/students/jpql/top-scorers?minMarks=90" } },
+    { "name": "JPQL By Course (Spring Boot)", "request": { "method": "GET", "url": "http://localhost:8080/students/jpql/course?name=Spring%20Boot" } },
+    { "name": "JPQL Department Summary", "request": { "method": "GET", "url": "http://localhost:8080/students/jpql/department-summary" } }
+  ]
+}

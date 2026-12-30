@@ -1,0 +1,23 @@
+# Build outputs & dependencies
+node_modules/
+target/
+dist/
+build/
+.angular/
+
+# Java / Maven / Logs
+*.class
+*.jar
+*.war
+*.log
+hs_err_pid*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+
+# Temp runtime artifacts
+Day-21-React-Routing-NodeJS/node-server/students_demo.txt
